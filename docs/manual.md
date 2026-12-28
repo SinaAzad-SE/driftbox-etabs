@@ -217,7 +217,7 @@ print it from there or save it as PDF. **Save as CSV** writes the tables for Exc
 | The model has not been analyzed | Run the analysis in ETABS or with **Run analysis** in Drift Box. |
 | "Not final yet" | Follow the line above the verdict. A ticked load case or the modal case has no results, the model does not give the factors of the lateral system, or it has changed since the full-stiffness cases were added. **Run analysis** also runs ticked cases that ETABS has as *Do not run*. |
 | No reduction is reported although the Direct Analysis Method is on | ETABS applies the factors after a steel design. Design once and run the analysis again. |
-| The reduction stays although the preference is *No Modification* | ETABS takes the factors off only after the steel design *and* the analysis have been run again. |
+| The reduction stays although the preference is *No Modification* | ETABS keeps the factors of the last steel design. Run the steel design *and* the analysis again. *Reset All Overwrites* takes the factors off too, but it also clears your own overwrites. |
 | "The cases cannot be added automatically" | A property file with frame sections is missing on this computer. Put it back, or follow the manual steps that the message shows. |
 | "The model would have changed in other places too" | Nothing was changed. The property file holds other values for a section than the model. The message names them. |
 | Too few modes | Raise the number of modes of the modal case until the mass share is reached. |
