@@ -1,0 +1,10 @@
+* text=auto
+*.cs   text diff=csharp
+*.bat  text eol=crlf
+*.md   text
+*.py   text
+*.EDB  binary
+*.e2k  binary linguist-documentation
+*.png  binary
+*.gif  binary
+*.ico  binary

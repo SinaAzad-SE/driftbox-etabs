@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Drift Box in published work, please cite it as below."
+title: "Drift Box for ETABS"
+abstract: "Story drift check for ETABS with full stiffness inside a model that is designed by the Direct Analysis Method."
+type: software
+authors:
+  - family-names: Azad
+    given-names: Sina
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/SinaAzad-SE/driftbox-etabs"
+keywords:
+  - ETABS
+  - story drift
+  - structural engineering
+  - earthquake engineering
+  - Direct Analysis Method

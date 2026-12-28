@@ -1,0 +1,18 @@
+# built on each machine
+dist/
+*.dll
+*.exe
+*.zip
+
+# ETABS models and output, except the examples
+*.EDB
+*.edb
+!examples/*.EDB
+*.$et
+*.ebk
+*_drift.html
+*_drift.csv
+
+# tests
+tests/work/
+__pycache__/

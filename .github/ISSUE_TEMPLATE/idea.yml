@@ -1,0 +1,10 @@
+name: An idea
+description: A code, a check or a building type that is missing
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is missing?
+      description: For a building code, please name the edition and the clauses.
+    validations: { required: true }

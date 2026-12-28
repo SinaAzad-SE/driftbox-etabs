@@ -1,0 +1,34 @@
+name: Something is wrong
+description: A wrong number, an error message, or something that does not work
+labels: [bug]
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: ETABS (Help > About) and Drift Box (upper left of its window)
+      placeholder: ETABS 22.7.0, Drift Box 1.0.0
+    validations: { required: true }
+  - type: input
+    id: code
+    attributes:
+      label: Code and load cases
+      placeholder: ASCE 7-16, EX_drift, RSX
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you see, and what did you expect?
+      description: If a number is wrong, please give the number from ETABS that you compared it with, and where you found it.
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes:
+      label: Error file
+      description: For an unexpected error, the last entry of %LOCALAPPDATA%\DriftBox\error.log
+      render: text
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Models
+      options:
+        - label: The model I attach, if any, is not a real project.
